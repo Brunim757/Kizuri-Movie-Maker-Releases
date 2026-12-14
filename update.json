@@ -1,8 +1,8 @@
 {
-  "version": "0.0.0",
-  "url": "https://github.com/KizuriStudio/Kizuri-Movie-Maker-Releases/releases",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "size": 0,
-  "notes": "Nenhuma versão publicada ainda.",
-  "published": "2026-01-01T00:00:00Z"
+  "version": "1.0.2",
+  "url": "https://github.com/KizuriStudio/Kizuri-Movie-Maker-Releases/releases/download/v1.0.2/KizuriMovieMakerSetup.exe",
+  "sha256": "83585b384dbc663cbc49037b6dcef4a404c8b055ff1d54f01d1cf06645e8078d",
+  "size": 136719099,
+  "notes": "Kizuri Movie Maker 1.0.2\r\n\r\nEditor de vídeo independente com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
+  "published": "2026-12-14T03:50:50Z"
 }
