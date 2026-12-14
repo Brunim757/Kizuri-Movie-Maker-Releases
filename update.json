@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "url": "https://github.com/Brunim757/Kizuri-Movie-Maker-Releases/releases/download/v1.0.11/KizuriMovieMakerSetup.exe",
-  "sha256": "dced3898601d01f97b9018e23130e1f0d74b9235eda354675fd46e42184c0cd0",
-  "size": 136741569,
-  "notes": "Kizuri Movie Maker 1.0.11\r\n\r\nEditor de vídeo com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Adiciona a barra de status inferior como no Movie Maker 2012\r\n- Corrige o travamento da reproducao: preenche planos do vmem\r\n- Autoteste grava o log incrementalmente e marca cada etapa do vmem\r\n- Usa o perfil Brunim757 nos links e atualizações e corrige o layout\r\n- Corrige tela preta e travamento na reproducao de video\r\n- Pré-visualização WYSIWYG e correções de travamento\r\n- Suporta a opção de filtro do FFmpeg 7.1+ e registra a versão no autoteste\r\n- Corrige execução do autoteste no CI (aguardar processo gráfico)\r\n- Adiciona autoteste de exportação executado no CI\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
-  "published": "2026-12-14T19:33:27Z"
+  "version": "1.0.12",
+  "url": "https://github.com/Brunim757/Kizuri-Movie-Maker-Releases/releases/download/v1.0.12/KizuriMovieMakerSetup.exe",
+  "sha256": "7e7833efcc19e0e0f2484e654ed25a109d8fd92bbcddacb71c216674cd27fee1",
+  "size": 136754164,
+  "notes": "Kizuri Movie Maker 1.0.12\r\n\r\nEditor de vídeo com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Corrige a pre-visualizacao preta do video e reforca a reproducao\r\n- Adiciona a barra de status inferior como no Movie Maker 2012\r\n- Corrige o travamento da reproducao: preenche planos do vmem\r\n- Autoteste grava o log incrementalmente e marca cada etapa do vmem\r\n- Usa o perfil Brunim757 nos links e atualizações e corrige o layout\r\n- Corrige tela preta e travamento na reproducao de video\r\n- Pré-visualização WYSIWYG e correções de travamento\r\n- Suporta a opção de filtro do FFmpeg 7.1+ e registra a versão no autoteste\r\n- Corrige execução do autoteste no CI (aguardar processo gráfico)\r\n- Adiciona autoteste de exportação executado no CI\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
+  "published": "2026-12-14T19:41:34Z"
 }
