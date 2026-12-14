@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/KizuriStudio/Kizuri-Movie-Maker-Releases/releases/download/v1.0.2/KizuriMovieMakerSetup.exe",
-  "sha256": "83585b384dbc663cbc49037b6dcef4a404c8b055ff1d54f01d1cf06645e8078d",
-  "size": 136719099,
-  "notes": "Kizuri Movie Maker 1.0.2\r\n\r\nEditor de vídeo independente com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
-  "published": "2026-12-14T03:50:50Z"
+  "version": "1.0.5",
+  "url": "https://github.com/KizuriStudio/Kizuri-Movie-Maker-Releases/releases/download/v1.0.5/KizuriMovieMakerSetup.exe",
+  "sha256": "3ac62b38be19b7dc2e4d77a853bf4d5b9e4b7576cad39df54b41397d1d9b66c5",
+  "size": 136720097,
+  "notes": "Kizuri Movie Maker 1.0.5\r\n\r\nEditor de vídeo com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Suporta a opção de filtro do FFmpeg 7.1+ e registra a versão no autoteste\r\n- Corrige execução do autoteste no CI (aguardar processo gráfico)\r\n- Adiciona autoteste de exportação executado no CI\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
+  "published": "2026-12-14T04:07:47Z"
 }
