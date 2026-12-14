@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/KizuriStudio/Kizuri-Movie-Maker-Releases/releases/download/v1.0.6/KizuriMovieMakerSetup.exe",
-  "sha256": "e3d364189e911a8bc1729d484d073b339870751288ea72e79f044a2391e5db25",
-  "size": 136719599,
-  "notes": "Kizuri Movie Maker 1.0.6\r\n\r\nEditor de vídeo com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Pré-visualização WYSIWYG e correções de travamento\r\n- Suporta a opção de filtro do FFmpeg 7.1+ e registra a versão no autoteste\r\n- Corrige execução do autoteste no CI (aguardar processo gráfico)\r\n- Adiciona autoteste de exportação executado no CI\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
-  "published": "2026-12-14T18:22:33Z"
+  "version": "1.0.10",
+  "url": "https://github.com/Brunim757/Kizuri-Movie-Maker-Releases/releases/download/v1.0.10/KizuriMovieMakerSetup.exe",
+  "sha256": "59e589b12ae3bf1960b2bb2731209d46326b4f09180c0c7c4628ec8e45e33486",
+  "size": 136747032,
+  "notes": "Kizuri Movie Maker 1.0.10\r\n\r\nEditor de vídeo com a interface clássica do Movie Maker 2012.\r\n\r\nAlterações desta compilação:\r\n- Corrige o travamento da reproducao: preenche planos do vmem\r\n- Autoteste grava o log incrementalmente e marca cada etapa do vmem\r\n- Usa o perfil Brunim757 nos links e atualizações e corrige o layout\r\n- Corrige tela preta e travamento na reproducao de video\r\n- Pré-visualização WYSIWYG e correções de travamento\r\n- Suporta a opção de filtro do FFmpeg 7.1+ e registra a versão no autoteste\r\n- Corrige execução do autoteste no CI (aguardar processo gráfico)\r\n- Adiciona autoteste de exportação executado no CI\r\n- Corrige restauração do ReadyToRun no CI\r\n- Kizuri Movie Maker 1.0: aplicativo completo, instalador e CI\r\n\r\nO instalador é por usuário e não exige privilégios de administrador.\r\nA partir desta versão, o próprio aplicativo verifica e instala atualizações.\r\n",
+  "published": "2026-12-14T19:25:57Z"
 }
